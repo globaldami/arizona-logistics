@@ -719,6 +719,10 @@ a {
   .hero-bottom-line span {
     width: 35px;
   }
+  .eyebrow {
+    color: #fff;
+    margin-top: 30px;
+  }
   .stats-grid,
   .service-grid,
   .steps-grid,

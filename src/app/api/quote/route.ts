@@ -28,7 +28,7 @@ export async function POST(request: Request) {
 
     const { data, error } = await resend.emails.send({
       from: 'Arizona Logistics <onboarding@resend.dev>',
-      to: ['stacktribe@gmail.com'],
+      to: ['tolarizona@gmail.com'],
       replyTo: email,
       subject: `New Quote Request from ${name}`,
       html: `
